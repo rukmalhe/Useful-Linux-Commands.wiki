@@ -122,3 +122,21 @@ GROUP=root"	</td></tr>
 <tr><td>	meminfo	</td><td>	Check memery	</td><td>	cat /proc/meminfo	</td></tr>
 <tr><td>	cpuinfo	</td><td>	Check cpu	</td><td>	cat /proc/cpuinfo	</td></tr>
 </table>
+
+## User Management Commands
+<table>
+<tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
+<tr><td>	uname -a	</td><td>		</td><td>	OS details : 64 /32 bit	</td></tr>
+<tr><td>	chown	</td><td>	change ownership	</td><td>	chown -R pseuser:causeway <install-directory>	</td></tr>
+<tr><td>	chmod	</td><td>	grand permission	</td><td>	chmod -R 775 <install-directory>	</td></tr>
+<tr><td>	passwd	</td><td>	change password	</td><td>	passwd <username>	</td></tr>
+<tr><td>	usermod 	</td><td>	Change home directory	</td><td>	"sudo /usr/sbin/usermod -d /opt/aepona/tws/pxuser/ pxuser
+"	</td></tr>
+<tr><td>	adduser	</td><td>	Add user	</td><td>	"
+sudo /usr/sbin/adduser/pxuser
+"	</td></tr>
+<tr><td>	usermod	</td><td>	modify user	</td><td>	"
+Modify user home
+sudo /usr/sbin/usermod -d /opt/aepona/pse/ pse
+"	</td></tr>
+</table>
