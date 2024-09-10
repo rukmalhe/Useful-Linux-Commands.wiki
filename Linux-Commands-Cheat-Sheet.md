@@ -140,3 +140,22 @@ Modify user home
 sudo /usr/sbin/usermod -d /opt/aepona/pse/ pse
 "	</td></tr>
 </table>
+
+## Environment Variable Commands
+<table>
+<tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
+<tr><td>	$ env | grep ORA	</td><td>	check environment paths	</td><td>	$ env | grep ORA	</td></tr>
+<tr><td>	sentenv	</td><td>	environment variables	</td><td>		</td></tr>
+<tr><td>	restore bash environment	</td><td>	bash: sentenv: command not found	</td><td>	"check following entries:
+root> /usr/bin/tcsh
+...
+root# setenv
+LESSKEY=/etc/lesskey.bin
+NNTPSERVER=fart
+INFODIR=/usr/local/info:/usr/share/info:/usr/info
+MANPATH=/usr/share/man:/usr/local/man:/usr/X11R6/man:/opt/gnome/share/man
+...
+_=/usr/bin/tcsh
+VENDOR=suse
+GROUP=root"	</td></tr>
+</table>
