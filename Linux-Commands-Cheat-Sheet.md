@@ -161,6 +161,7 @@ GROUP=root"	</td></tr>
 </table>
 
 ## File Compression and Archiving Commands
+<table>
 <tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
 <tr><td>	tar	</td><td>	file archive/unzip	</td><td>	"tar -xzvf aaaa.tar.gz
 /usr/local: tar xvf Desktop/firefox-2.0.0.3.tar.gz -C/usr/local/lib/"	</td></tr>
