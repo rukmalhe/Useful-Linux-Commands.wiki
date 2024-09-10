@@ -93,4 +93,21 @@ _=/usr/bin/tcsh
 VENDOR=suse
 GROUP=root"	</td></tr>
 </table>
+## Process Management Commands
+<table>
+<tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
+<tr><td>	ps aux	</td><td>	check process details by name	</td><td>	ps aux|grep oam	</td></tr>
+<tr><td>	reboot [-n] [-w] [-d] [-f] [-i]	</td><td>	rebooting	</td><td>	"d Don't write the wtmp record. The -n flag implies -d.
+-h Put all harddrives on the system in standby mode just before halt or poweroff.
+-i Shut down all network interfaces just before halt or reboot.
+-l Suppress sending a message to the system log daemon, syslogd, about who executed halt .
+-n Prevent the sync before reboot or halt.
+-p When halting the system, do a poweroff. This is the default when halt is called as poweroff.
+-q Quick halt. No graceful shutdown is attempted.
+-r Force halt or reboot, don't call shutdown.
+-y Halt the system, even from a dialup terminal.
+-w Don't actually reboot or halt but only write the wtmp record (in the /var/log/wtmp file)."	</td></tr>
+<tr><td>	lsof	</td><td>	check process id by port number	</td><td>	sudo /usr/sbin/lsof  -w -n -i :9216	</td></tr>
+<tr><td>	top	</td><td>	display top cpu and mem usage in the kernel	</td><td>		</td></tr>
+</table>
 
