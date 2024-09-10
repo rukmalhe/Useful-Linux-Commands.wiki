@@ -93,7 +93,9 @@ _=/usr/bin/tcsh
 VENDOR=suse
 GROUP=root"	</td></tr>
 </table>
+
 ## Process Management Commands
+
 <table>
 <tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
 <tr><td>	ps aux	</td><td>	check process details by name	</td><td>	ps aux|grep oam	</td></tr>
