@@ -112,4 +112,12 @@ GROUP=root"	</td></tr>
 <tr><td>	lsof	</td><td>	check process id by port number	</td><td>	sudo /usr/sbin/lsof  -w -n -i :9216	</td></tr>
 <tr><td>	top	</td><td>	display top cpu and mem usage in the kernel	</td><td>		</td></tr>
 </table>
-
+## System Information Commands
+<table>
+<tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
+<tr><td>	free	</td><td>	show memory RAM	</td><td>		</td></tr>
+<tr><td>	df	</td><td>	Show Hard-ware space	</td><td>	df -h	</td></tr>
+<tr><td>	du	</td><td>	summarized space by folders	</td><td>	du -sh /*	</td></tr>
+<tr><td>	meminfo	</td><td>	Check memery	</td><td>	cat /proc/meminfo	</td></tr>
+<tr><td>	cpuinfo	</td><td>	Check cpu	</td><td>	cat /proc/cpuinfo	</td></tr>
+</table>
