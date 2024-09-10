@@ -27,14 +27,14 @@
 <tr><td>  crontab -e  </td><td>  </td><td>  crontab -e  </td></tr>
 <tr><td>  var log  </td><td>  Checking the cron task is working  </td><td>  sudo tail -500f /var/log/cron  </td></tr>
 <tr><td>  ls  </td><td>  Displays file types, owner, group, size, date and filename.Displays all files, including hidden files (suffixed with “.”).Displays files with human readable format, e.g. 1k, 100MB, 1G.  </td><td>  ls -lls -als -h  </td></tr>
-<tr><td>  display all programs in the console  </td><td>     </td><td>  sudo -l  </td></tr>
-<tr><td>  ckeck fiels sizes in system  </td><td>  </td><td>  find . -ls \ sort -nrk7 \head -10  </td></tr>
-<tr><td>  Checking OS version  </td><td>  </td><td>  cat /etc/*release*  </td></tr>
-<tr><td>  log taking continuously  </td><td>  </td><td>  tail -F ase.log  </td></tr>
-<tr><td>  opening remote window  </td><td>  </td><td>  ssh aseuser@gram -Y  </td></tr>
-<tr><td>  cronjob to delete logs  </td><td>  </td><td>  * * * * * find /u01/app/oracle/diag/rdbms/aepdb/aepdb/trace/alert_aepdb.log -mtime +7 -exec rm -f {} \;  </td></tr>
-<tr><td>  copy context from line number to  </td><td>  </td><td>  sed -n '8,13p' datafile.txt > newfile.txt  </td></tr>
-<tr><td>  recover rm file  </td><td>  </td><td>  https://www.linux.com/news/bring-back-deleted-files-lsof  </td></tr>
-<tr><td>  copy range of lines and create a file >>  </td><td>  </td><td>  :100,200w filename  </td></tr>
-<tr><td>  GuessEdition replacing  </td><td>  </td><td>  sudo -lexecute /media/VBOXADDITIONS_*/autorun.sh  </td></tr>
+<tr><td>  -l  </td><td>  display all programs in the console   </td><td>  sudo -l  </td></tr>
+<tr><td>  find  </td><td> ckeck fiels sizes in system </td><td>  find . -ls \ sort -nrk7 \head -10  </td></tr>
+<tr><td>  cat  </td><td> Checking OS version </td><td>  cat /etc/*release*  </td></tr>
+<tr><td>  tail </td><td> log taking continuously </td><td>  tail -F ase.log  </td></tr>
+<tr><td>  ssh </td><td> opening remote window  </td><td>  ssh aseuser@gram -Y  </td></tr>
+<tr><td>   cronjob </td><td>  cronjob to delete logs</td><td> find /u01/app/oracle/diag/rdbms/aepdb/aepdb/trace/alert_aepdb.log -mtime +7 -exec rm -f {} \;  </td></tr>
+<tr><td>  sed </td><td> copy context from line number to </td><td>  sed -n '8,13p' datafile.txt > newfile.txt  </td></tr>
+<tr><td>  rm </td><td> recover rm file </td><td>  https://www.linux.com/news/bring-back-deleted-files-lsof  </td></tr>
+<tr><td> vi  </td><td> copy range of lines and create a file </td><td>  :100,200w filename  </td></tr>
+
 </table>
