@@ -38,3 +38,39 @@
 <tr><td> vi  </td><td> copy range of lines and create a file </td><td>  :100,200w filename  </td></tr>
 
 </table>
+
+## Networking Commands
+<table>
+<tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
+<tr><td>	vncserver	</td><td>	start vnc server	</td><td>	vncserver	</td></tr>
+<tr><td>	vncpass	</td><td>	to setup the password of the vncserver	</td><td>	vncpass	</td></tr>
+<tr><td>	manage vnc server	</td><td>	manage vnc server	</td><td>	"1) If the VNC server process stills exists, and it was started with DISPLAY:1, then kill it will command  vncserver -kill :1
+
+2) Start it again by executing vncserver :1
+
+Now, you can confirm the VNC server is up again by executing netstat command:
+
+netstat -tulpan | grep vnc
+"	</td></tr>
+<tr><td>	network	</td><td>	network restart	</td><td>	sudo /sbin/service network restart	</td></tr>
+<tr><td>	netstat -a	</td><td>	check networ details	</td><td>	netstat -a | grep 19001	</td></tr>
+<tr><td>	netstat -tulpn	</td><td>	running all the ports by process id	</td><td>	netstat -tulpn |grep 9001	</td></tr>
+<tr><td>	network restart	</td><td>		</td><td>	 sudo /etc/init.d/network restart	</td></tr>
+<tr><td>	netstat -an	</td><td>		</td><td>	netstat -an |grep 389	</td></tr>
+<tr><td>	ssh -X	</td><td>	X window loging	</td><td>	ssh -X oracle@10.30.2.49	</td></tr>
+<tr><td>	CTL +SHIFT+ ]	</td><td>	telent escape	</td><td>	CTL +SHIFT+ ]	</td></tr>
+<tr><td>	Export DISPLAY in solaris	</td><td>	vnc User setup	</td><td>	"
+cho $DISPLAY , and get the display id
+xhost +
+log to correct user
+change to bash
+export DISPLAY=:3.0"	</td></tr>
+<tr><td>	snoop	</td><td>	Snoop >>	</td><td>	http://www.solarisblog.org/network/snoop-command-examples/	</td></tr>
+<tr><td>		</td><td>		</td><td>	ssh danube.aepona.com -l tws -X	</td></tr>
+<tr><td>	wireshark	</td><td>	start wireshark	</td><td>	usr/sbin/wireshark	</td></tr>
+<tr><td>	nslookup	</td><td>		</td><td>	nslookup	</td></tr>
+<tr><td>		</td><td>		</td><td>	find machine name from IP	</td></tr>
+<tr><td>	tcpdump	</td><td>		</td><td>	sudo /usr/sbin/tcpdump -w  /opt/aepona/tcp-dump/2010-sep-15.tcpdump-primary -s 3038 host 203.94.90.244 and port 19001 -i any -p 	</td></tr>
+<tr><td>	Getting line counter of the file	</td><td>		</td><td>	wc -l ase.log	</td></tr>
+<tr><td>	trace on command line	</td><td>		</td><td>	tcpdump -i eth0 | grep 172.30.40.116	</td></tr>
+</table>
