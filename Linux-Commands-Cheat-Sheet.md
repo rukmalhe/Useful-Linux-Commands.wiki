@@ -165,7 +165,6 @@ GROUP=root"	</td></tr>
 <tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
 <tr><td>	tar	</td><td>	file archive/unzip	</td><td>	"tar -xzvf aaaa.tar.gz
 /usr/local: tar xvf Desktop/firefox-2.0.0.3.tar.gz -C/usr/local/lib/"	</td></tr>
-<tr><td>		</td><td>	file archive/unzip	</td><td>		</td></tr>
 <tr><td>	tar	</td><td>	file archive/unzip	</td><td>	"x = eXtract, this indicated an extraction ( c = create to create )
 v = verbose (optional) the files with relative locations will be displayed.
 z = gzip-ped; j = bzip2-zipped
@@ -173,4 +172,10 @@ f = from/to file ... (what is next after the f is the archive file)
 tar xvzf file-1.0.tar.gz - for a gzip compress tar file (.tgz or .tar.gz)
 tar xvjf file-1.0.tar.bz2 - for a bzip2 compressed tar file (.tbz or .tar.bz2)
 tar xvf file-1.0.tar - for uncompressed tar file (.tar)"	</td></tr>
+</table>
+
+## Shortcuts Commands
+<table>
+<<tr><td>	Command	</td><td>	Description	</td><td>	Example	</td></tr>
+<tr><td>	vi	</td><td>	Find and replace on vi editor	</td><td>	:%s/\n/;\r/g	</td></tr>
 </table>
